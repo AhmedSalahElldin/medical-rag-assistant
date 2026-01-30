@@ -1,0 +1,30 @@
+# langchain
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-openai>=0.2.0
+langchain-text-splitters>=0.3.0
+
+# langgraph
+langgraph>=0.2.0
+
+# vector store
+faiss-cpu>=1.8.0
+
+# llm
+openai>=1.50.0
+
+# document processing
+pypdf>=4.0.0
+beautifulsoup4>=4.12.0
+
+# utils
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+typing-extensions>=4.0.0
+
+# wikipedia
+wikipedia>=1.4.0
+
+# ui
+streamlit>=1.38.0
